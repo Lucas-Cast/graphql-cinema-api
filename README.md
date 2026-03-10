@@ -12,3 +12,7 @@ Run `npm i` and then `npm start` to run the server
 - GraphQL
 - Prisma
 - Node.js
+
+## Contributing
+
+Feel free to open issues and pull requests!
